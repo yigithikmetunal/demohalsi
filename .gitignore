@@ -1,0 +1,31 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+out/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+.vs/
+.vscode/
+
+# Test & coverage results
+TestResults/
+coverage*/
+*.trx
+*.coverage
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Local runtime data & secrets
+reservations.json
+.env
+.env.*
+!.env.example
